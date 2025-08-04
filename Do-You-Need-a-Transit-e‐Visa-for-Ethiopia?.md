@@ -31,7 +31,7 @@ You will need a transit visa if:
 * The Ethiopian transit e‑visa is usually valid for up to 24 hours and is very easy to get online.
 
 ## How to Apply for an Ethiopian Transit e-Visa
-<img width="2500" height="1600" alt="ethiopia-visa-application" src="https://github.com/user-attachments/assets/1cffc496-06e2-455f-a1e1-a5b324e3e135" />
+<img width="1400" height="1000" alt="ethiopia-visa-application" src="https://github.com/user-attachments/assets/1cffc496-06e2-455f-a1e1-a5b324e3e135" />
 
 The application process is simple, and you can do it completely online. Here’s what you need to do:
 
@@ -79,16 +79,29 @@ Travel is always smoother when you’re prepared. Now you know exactly what to e
 
 ## Frequently Asked Questions (FAQ)
 **1. Can I leave Addis Ababa airport without a transit visa?**
+
  No, you cannot. If you want to step outside the airport, even for a few hours, you must have a transit e‑visa.
+
 **2. How long is the Ethiopia transit e‑visa valid for?**
+
  Usually up to 24 hours, enough for short hotel stays or city visits during a layover.
+
 **3. How long does it take to get an Ethiopian transit e‑visa?**
+
  Most travelers receive their visa within a few days, but it’s best to apply at least a week before your trip to be safe.
+
 **4. Can I sleep at Addis Ababa airport without a visa?**
+
  Yes, you can. The airport has lounges, seating areas, and some cafes open 24/7. Many travelers spend overnight layovers inside without leaving.
+
 **5. Do children need a transit visa too?**
+
  Yes, every traveler, including children, needs a visa if they plan to leave the airport during the layover.
+
 **6. What happens if my layover is exactly 12 hours?**
+
  If your stop is exactly 12 hours, you usually don’t need a visa as long as you remain inside the airport. But if you think you may need to leave, it’s better to apply just in case.
+
 **7. Is the visa fee refundable if I don’t use it?**
+
  No, visa fees are usually non‑refundable, so apply only if you’re sure you may need to leave the airport.
