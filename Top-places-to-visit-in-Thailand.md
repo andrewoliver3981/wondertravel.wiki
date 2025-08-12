@@ -46,10 +46,14 @@ Thailand offers a once-in-a-lifetime experience through a land of contrasts, whe
 The mainland offers a rich cultural experience, from the colourful chaos of Bangkok to the serene spirituality of Chiang Mai, and Phuket and Koh Samui offer luxury and a vibrant beach life. Thailand has something to offer every type of traveller, whether they are looking for exciting activities, a spiritual connection, or just the pleasure of unwinding by the sea. 
 ## FAQS 
 **1. What are the must-visit places in Thailand for first-timers?**
+
  Top spots include Bangkok for city life and temples, Phuket for beaches and nightlife, Chiang Mai for culture and mountains, Ayutthaya for ancient ruins, and Koh Samui or Koh Tao for island escapes.
 **2. What unique cultural sites should I see in Thailand?**
+
  Don’t miss the Grand Palace and Wat Pho in Bangkok, the Sanctuary of Truth in Pattaya, and the ancient city of Ayutthaya. Each offers a different view into Thailand’s rich history and artistry.
 **3. Where can I experience Thailand’s natural beauty?**
+
  Head to Pai for mountain scenery and waterfalls, Khao Sok National Park for rainforests and lakes, or explore the stunning beaches and marine parks around Phuket and Koh Samui.
 **4. What’s the best way to combine city, culture, and beach in one Thailand trip?**
+
  Mix a few days in Bangkok for temples and street food, fly north to Chiang Mai for history and local crafts, then finish with island time on Phuket or Koh Samui for sun, sand, and sea.
