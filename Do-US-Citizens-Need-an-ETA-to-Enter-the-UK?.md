@@ -20,7 +20,6 @@ The UK ETA is for travelers who want to:
 If you are a US citizen planning a short visit (up to six months), the ETA will be your main requirement, replacing the current visa-free entry for some travelers. You can read more about [UK ETA for U.S Citizens](https://united-kingdom-visa.com/uk-eta-for-united-states/).
 ## How to Apply for a UK ETA
 The process is simple and fully online. Here’s what you need to do:
-<img width="1000" height="700" alt="united-kingdom-visa com_apply-eta_" src="https://github.com/user-attachments/assets/36df48ef-bd8b-4f1c-b2b2-d0b9d3ec408e" />
 
 Step 1: Fill in Your Details
 * You will need to provide: 
@@ -30,16 +29,20 @@ Step 1: Fill in Your Details
 * Travel dates and flight information (if available)
 * Double-check all details. Errors can delay approval.
 
-Step 2: Upload a Passport Photo
+**Step 2: Upload a Passport Photo**
+
 * A clear passport-style photo is required. Make sure it is recent, well-lit, and without shadows or hats.
 
 **Step 3: Pay the Fee**
+
 * There is a small online fee for the ETA. Payment is made via credit or debit card. After payment, you’ll receive a confirmation email.
 
 **Step 4: Submit Your Application**
+
 * After checking all the information, submit your application. Most applications are approved within a day or two, but it’s best to apply at least one week before your flight.
 
 **Step 5: Receive Your ETA**
+
 * Once approved, your ETA will be sent to your email. You can print it or save it on your phone. Airport officials can also check it electronically, linked to your passport.
 
 ## Benefits of Applying for a UK ETA
