@@ -7,7 +7,6 @@ From adventure seekers exploring the mountains to travelers relaxing on pristine
 
 ## Applying for a Togo eVisa – Simplifying Travel
 For most international visitors, a Togo eVisa is required to enter the country. The eVisa system has made it easier for tourists to visit without long waits or complicated procedures.
-<img width="2108" height="1082" alt="togo-evisa com_apply-now_ (1)" src="https://github.com/user-attachments/assets/a991f570-6666-4ab4-89d0-b17c3b26a927" />
 
 **Key points about the Togo eVisa:**
 * Eligibility: Citizens from many countries can [apply for Togo eVisa online](https://togo-evisa.com/how-to-apply/).
