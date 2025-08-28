@@ -36,6 +36,8 @@ Having a valid Togo eVisa ensures a smooth arrival and allows travelers to focus
 * Togo has taken advantage of its natural areas for the country’s tourism sector to flourish, from extensive beaches that go on forever and massive mountains that are filled with forests that keep the biodiversity strong and healthy.  
 * Togo is also full of native animals, from wild elephants that graze grass fields, herds of hippos that laze about in muddy water, and countless bird species that migrate to Togo for its warmer climate.   
 * Togo is also filled with plenty of open fields and national parks that keep copious amounts of wildlife preserved and maintained by the government of Togo. 
+
 Togo has been able to produce multiple things that brought worldwide fame for its benefit, and has greatly benefited from its rewards! 
 Although it is one of the countries that has the least amount of development currently in the world, it has shown great progress in shaping its future by mining and exporting a mineral that is considered to be highly essential for growing food. 
+
 The passion that the citizens feel whenever they have a chance to display what their country is all about and what their country can provide for the world is extremely admirable and a big reason why tourists keep on visiting this small country every year.
