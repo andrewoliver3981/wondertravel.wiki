@@ -58,6 +58,7 @@ Known for its tree-climbing lions (yes, lions that perch in trees!) and flocks o
 <img width="512" height="512" alt="unnamed (37)" src="https://github.com/user-attachments/assets/9a011abf-5ad8-4c8f-b6c6-d147b764f8c4" />
 
 Remote, wild, and less visited—Ruaha is where you go if you want to feel like you’ve stepped into untouched Africa. The park has one of the largest elephant populations in the region, and its landscapes are raw and rugged.
+
 ### Selous Game Reserve (Nyerere National Park)
 <img width="512" height="512" alt="unnamed (38)" src="https://github.com/user-attachments/assets/ab5d1d49-0fda-436c-9007-e1954180efd3" />
 
