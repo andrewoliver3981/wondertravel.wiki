@@ -9,6 +9,7 @@ For many travelers, Mexico has a tourist-friendly entry policy. Here’s a quick
 
 **1. Visa-Free Entry**
 Citizens of the U.S., Canada, EU countries, Japan, Australia, New Zealand, and several Latin American nations can visit Mexico without a visa for up to 180 days for tourism.
+
 **2. [Mexico Tourist Visa](https://mexico-e-visa.com/mexico-tourist-land-card/) (for non-visa-exempt travelers)**
 * If your country is not visa-exempt, you’ll need a Tourist Visa (Forma Migratoria Múltiple – FMM).
 * Valid for up to 180 days.
