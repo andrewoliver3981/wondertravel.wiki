@@ -11,17 +11,26 @@ If you are planning to travel to Togo, most foreign citizens need a Togo eVisa t
 Citizens of most countries, including India, the USA, UK, EU nations, and many others, must apply for an eVisa before traveling.
 Some nationalities may get a visa on arrival, but it is safer to apply online in advance to ensure smooth entry.
 ### Types of eVisa
+
 **[Togo Tourist eVisa](https://togo-evisa.com/tourist-evisa/)**
+
 * Valid for 30 days.
+
 * Ideal for sightseeing, shopping, and exploring cities and nature.
+
 **[Togo Business Visa](https://togo-evisa.com/business-visa/)**
+
 * For short business trips or meetings.
+
 * Usually valid for 30–90 days.
+
 **Transit eVisa**
+
 * Valid for 5 days for travelers passing through Togo on the way to another country.
 
 ## 1. Lomé Grand Market (Marché de Lomé)
 The Lomé Grand Market is one of the most popular places for tourists. It is a lively and colorful market where you can experience the heart of Togo’s culture.
+
 <img width="512" height="512" alt="unnamed - 2025-09-06T134219 399" src="https://github.com/user-attachments/assets/e9cdccc2-0498-4492-b6ef-afba5918b923" />
 
 **What to See and Buy**
@@ -38,6 +47,7 @@ The Lomé Grand Market is one of the most popular places for tourists. It is a l
 
 ## 2. Lomé Beach
 Lomé is famous for its sandy beaches along the Atlantic Ocean. The beaches are perfect for relaxation, swimming, and enjoying the sunset.
+
 <img width="512" height="512" alt="unnamed - 2025-09-06T134429 704" src="https://github.com/user-attachments/assets/79b2f67c-00df-4cc7-b551-71a8e5bdc637" />
 
 **What to Do**
@@ -53,6 +63,7 @@ Lomé is famous for its sandy beaches along the Atlantic Ocean. The beaches are 
 
 ## 3. Togo National Museum (Musée National du Togo)
 For history lovers, the Togo National Museum in Lomé is a must-visit. It showcases the country’s rich history, traditions, and culture.
+
 <img width="512" height="512" alt="unnamed - 2025-09-06T134541 666" src="https://github.com/user-attachments/assets/ee2c627e-08a0-4794-87b2-65aa68c92cdf" />
 
 **What to See**
@@ -68,6 +79,7 @@ For history lovers, the Togo National Museum in Lomé is a must-visit. It showca
 
 ## 4. Fetish Market (Marché des Fétiches)
 One of Lomé’s unique attractions is the Fetish Market, also called the Voodoo Market. It is famous for traditional medicine, charms, and spiritual items.
+
 <img width="512" height="512" alt="unnamed - 2025-09-06T134646 789" src="https://github.com/user-attachments/assets/aa6025aa-9953-4c32-9595-11a53af6895c" />
 
 **What to See**
@@ -83,6 +95,7 @@ One of Lomé’s unique attractions is the Fetish Market, also called the Voodoo
 
 ## 5. Lomé Cathedral (Cathédrale du Sacré-Cœur)
 The Lomé Cathedral is an important religious site and a beautiful example of architecture.
+
 <img width="512" height="512" alt="unnamed - 2025-09-06T134744 344" src="https://github.com/user-attachments/assets/6de7e627-761c-4bcb-a6e9-9b8ef7fd273f" />
 
 **What to See**
@@ -98,6 +111,7 @@ The Lomé Cathedral is an important religious site and a beautiful example of ar
 
 ## 6. Akodessewa Fetish Market
 Another famous market in Lomé is the Akodessewa Fetish Market, slightly different from the Grand Market.
+
 <img width="512" height="512" alt="unnamed - 2025-09-06T134901 464" src="https://github.com/user-attachments/assets/1ae1fe9b-9b93-4333-85c1-e1c5e8634573" />
 
 * **What Makes It Special**: It is the largest voodoo market in West Africa.
@@ -107,6 +121,7 @@ Visiting Akodessewa is educational and gives insight into the beliefs of the loc
 
 ## 7. Independence Monument (Monument de l’Indépendance)
 The Independence Monument is a symbol of Togo’s freedom and national pride.
+
 <img width="512" height="512" alt="unnamed - 2025-09-06T135001 083" src="https://github.com/user-attachments/assets/0d542bd7-ff35-4360-9d36-66a3f7d6f633" />
 
 
@@ -123,6 +138,7 @@ The Independence Monument is a symbol of Togo’s freedom and national pride.
 
 ## 8. Akpakpa Hills and Nature Spots
 For tourists who love nature, Lomé has green hills and small nature spots around the city.
+
 <img width="512" height="512" alt="unnamed - 2025-09-06T135159 073" src="https://github.com/user-attachments/assets/22d885a0-389e-42c8-9bd7-d37eba4c93cf" />
 
 **Activities**
@@ -132,9 +148,10 @@ For tourists who love nature, Lomé has green hills and small nature spots aroun
 Nature spots provide a quiet escape from the busy city life of Lomé.
 
 ## 9. Local Beaches and Fishing Villages
-Outside t
+Outside the main city, there are smaller beaches and fishing villages near Lomé.
+
 <img width="512" height="512" alt="unnamed - 2025-09-06T135308 188" src="https://github.com/user-attachments/assets/d8f54cd8-c657-47ef-9ed4-9c581e49c921" />
-he main city, there are smaller beaches and fishing villages near Lomé.
+
 
 * **What to See**: Traditional fishing methods, colorful boats, and fresh seafood.
 * **Activities**: Buy fresh fish, enjoy boat rides, and experience local life.
