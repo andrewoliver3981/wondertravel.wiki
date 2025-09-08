@@ -20,18 +20,24 @@ However, some countries have special agreements with Algeria, which may allow th
 
 ## How to Apply for Algeria eVisa
 Applying for an Algeria eVisa is simple and can be done online. Here’s a step-by-step process:
+
 **Fill in Personal Details**
+
 * Include your passport number, full name, and travel dates.
 * Make sure all information matches your passport exactly.
+
 **Upload Required Documents**
 * A recent passport-style photo is required.
 * Scan or upload a copy of your passport.
+
 **Pay the Fee**
 * Payment is done online with a credit or debit card.
 * Keep a copy of the receipt for your records.
+
 **Submit Your Application**
 * Review all details carefully before submitting.
 * Errors may cause delays in approval.
+
 **Wait for Approval**
 * Most eVisas are approved within 3–7 business days.
 * You will receive confirmation via email.
